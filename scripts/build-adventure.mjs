@@ -19,6 +19,7 @@ const repoPackDir = path.join(repoRoot, "packs", packName);
 const baseUrl = "http://127.0.0.1:30000";
 const joinUrl = `${baseUrl}/join`;
 const adminPassword = process.env.FOUNDRY_ADMIN_PASSWORD ?? "";
+const userPassword = process.env.FOUNDRY_USER_PASSWORD ?? "";
 const userId = "4XHrOK8LHN0LpKUD";
 const foundryAppName = "Foundry Virtual Tabletop";
 const foundryProcessMatch = "/Applications/Foundry Virtual Tabletop.app/Contents/MacOS/Foundry Virtual Tabletop";
@@ -774,7 +775,24 @@ function buildCustomActors() {
         naturalAttackDamage: "1d3",
         stats: { ms: 14, in: 13, dx: 11, ch: 15, cn: 12, ps: 10 },
         hp: 24,
-        biography: htmlParagraphs("Sela keeps Black Spring together with equal parts good sense, shameless bargaining, and the sort of stare that can make armed fools remember they have better things to do.")
+        biography: htmlParagraphs(
+          "Sela Harrow did not inherit Black Spring so much as refuse to let it collapse. Years of trading with scavengers, smugglers, and hopeful idiots taught her that survival is mostly a matter of spotting lies early and pricing desperation correctly.",
+          "She runs the village by consensus when time allows and by blunt instruction when it does not. People grumble about her decisions right up until they notice she was right again, at which point they begin grumbling about her tone instead.",
+          "The recent parn raids have her balancing three disasters at once: frightened villagers, thinning stores, and the risk that one more bad dusk turns practical fear into panic. She is tired, very alert, and in no mood for heroics that create extra funerals."
+        ),
+        appearance: htmlParagraphs(
+          "A lean PSH woman in layered scavenged coats, polished brass tokens of office, and a weather-stained patch cloak that looks plain until you realize every repair was done with careful hands and expensive thread.",
+          "Her face is narrow, sun-marked, and usually set in a level expression that can pass for patience right up until someone tests it. She carries a work knife like a tool, not a threat, which somehow makes it more convincing."
+        ),
+        notes: htmlParagraphs(
+          "Sela wants the raids ended fast enough that Black Spring does not start making ugly choices about rationing, blame, or exile. She will back competent outsiders immediately if they present a workable plan and do not waste time performing confidence.",
+          "Under pressure she becomes colder, more decisive, and less interested in anyone's pride. If the party dithers while villagers are dying, she starts assigning tasks instead of asking nicely."
+        ) + htmlList([
+          "<strong>Roleplay cues:</strong> measured voice, dry bargaining humor, and a habit of ending bad arguments by naming the actual problem.",
+          "<strong>What she wants:</strong> protect Black Spring, keep the condenser intact, and avoid losing authority to fear.",
+          "<strong>Adventure hook:</strong> Sela can authorize supplies, guides, and broad discretion if the party commits to taking the fight to the Glasshive.",
+          "<strong>Pressure point:</strong> casualties among children or damage to the water system push her from practical to ruthless very quickly."
+        ])
       }),
       items: [patchCloak, scoutKnife, fieldKit]
     }),
@@ -795,7 +813,24 @@ function buildCustomActors() {
         naturalAttackDamage: "1d4",
         stats: { ms: 11, in: 12, dx: 15, ch: 10, cn: 13, ps: 12 },
         hp: 28,
-        biography: htmlParagraphs("Tern runs watches, arrows, and panic with the precision of someone who has no interest in getting eaten by administrative failure.")
+        biography: htmlParagraphs(
+          "Tern Voss keeps Black Spring alive by assuming every wall will fail eventually and every guard will make the wrong call at least once. That grim little philosophy has made him an excellent captain and a deeply unrelaxing person to share a meal with.",
+          "He came to the village after too many miles as a caravan outrider and too many skirmishes in places where leadership meant shouting at survivors. Black Spring offered him a wall worth defending and people stubborn enough to learn, so he stayed.",
+          "The raids have confirmed his least favorite theory: the parns are not acting like animals or raiders operating on opportunity. Something is driving them with purpose, and he wants the source found before the next attack lands on a night he cannot blunt."
+        ),
+        appearance: htmlParagraphs(
+          "A hawk-featured humanoid with a rangy frame, close-bound feathers along his forearms, and amber eyes that keep measuring sight lines even while he pretends to be listening.",
+          "His lamellar harness is clean, repaired, and stripped of decoration. Voss looks like a man who distrusts excess weight, excess words, and excess optimism in exactly that order."
+        ),
+        notes: htmlParagraphs(
+          "Voss respects competence faster than charm. He becomes an ally the moment the party proves they can follow a plan under pressure, and a problem the moment they improvise with villagers' lives.",
+          "In a crisis he defaults to triage: hold the wall, cover civilians, deny the enemy bright salvage, then count bodies later with visible self-disgust."
+        ) + htmlList([
+          "<strong>Roleplay cues:</strong> clipped sentences, tactical observations offered as if everyone should already have noticed them, and approval so faint it barely qualifies as a weather event.",
+          "<strong>What he wants:</strong> locate the raid route, fortify the weak approach, and stop bleeding defenders to a threat nobody understands yet.",
+          "<strong>Adventure hook:</strong> he provides the trail sketch and can brief the party on likely ambush points and the rear route into the ruins.",
+          "<strong>Pressure point:</strong> losing sentries under his command hits him hard and makes him much harsher about risk."
+        ])
       }),
       items: [lamellarHarness, bow, scrapSpear]
     }),
@@ -815,7 +850,24 @@ function buildCustomActors() {
         naturalAttackDamage: "1d4",
         stats: { ms: 13, in: 13, dx: 10, ch: 14, cn: 12, ps: 9 },
         hp: 22,
-        biography: htmlParagraphs("Brin can set a bone, close a wound, and make a grown scavenger cry just by raising an eyebrow. Usually in that order.")
+        biography: htmlParagraphs(
+          "Mother Brin has served as Black Spring's healer long enough that half the village claims she delivered them, stitched them, or threatened them back to health personally. All three are probably true.",
+          "She came out of older settlement roads with satchels full of medical salvage, folk remedies, and the rare talent of knowing which Ancient supplies still work and which ones will kill you with confidence. Black Spring learned quickly that Brin's bedside manner is optional but her competence is not.",
+          "The wounded from the recent raids all describe the same detail: a hum in the jaw and teeth, like metal singing somewhere far underground. Brin dislikes mysteries inside the body, and she would very much like someone to go break the source."
+        ),
+        appearance: htmlParagraphs(
+          "A broad-shouldered older woman wrapped in practical shawls, sun-faded wraps, and a healer's apron marked with old tincture stains that no washing has ever quite defeated.",
+          "Her gray hair is braided tight and pinned out of the way, and her eyes have the calm, assessing look of someone who has already decided whether you need soup, stitches, or a lecture."
+        ),
+        notes: htmlParagraphs(
+          "Brin wants the raids stopped, but more specifically she wants the strange resonance source identified before it starts doing something worse than agitating parns. She is quicker than most villagers to believe the problem is technological or mutational, not supernatural.",
+          "When people panic, Brin gets sharper rather than softer. She can steady a room, shame a coward, and hand out practical tasks with the authority of someone nobody sensible argues with while bleeding."
+        ) + htmlList([
+          "<strong>Roleplay cues:</strong> blunt compassion, dry medical analogies, and zero tolerance for melodrama when triage is underway.",
+          "<strong>What she wants:</strong> protect the vulnerable, understand the resonance effect, and keep fear from turning the village cruel.",
+          "<strong>Adventure hook:</strong> she can point the party toward the northeast hum and explain the evidence linking dead parn barbs to the sinkhole.",
+          "<strong>Pressure point:</strong> if healers or supplies are threatened, Brin becomes frighteningly direct about priorities."
+        ])
       }),
       items: [patchCloak, medSatchel, mutationSource("Intuition")]
     }),
@@ -836,7 +888,24 @@ function buildCustomActors() {
         naturalAttackDamage: "1d4",
         stats: { ms: 9, in: 11, dx: 10, ch: 9, cn: 14, ps: 15 },
         hp: 30,
-        biography: htmlParagraphs("Cobb repairs hinge plates, spearheads, and occasionally attitudes. He is usually at the forge. Unfortunately, the parns have noticed.")
+        biography: htmlParagraphs(
+          "Cobb Irontine is the sort of smith every salvage village needs and every argument eventually circles back to. If it hinges, holds an edge, carries load, or keeps raiders out, Cobb has probably repaired it with profanity and excellent technique.",
+          "He was born in a boar-blood line that solved many problems by charging them, but years at the forge taught him that patience applied with enough heat can be just as destructive. He still prefers a direct approach; he is simply more selective now about what deserves the hammer.",
+          "The parns' fixation on polished metal has made Cobb's shop a repeated target, which he considers insulting on both practical and artistic grounds. He badly wants the creatures dead or gone, preferably after they learn to regret damaging good work."
+        ),
+        appearance: htmlParagraphs(
+          "A heavy-set boar-featured humanoid with soot worked into his hide, thick arms corded from years at the forge, and short tusks capped in scarred metal bands.",
+          "He wears a patched boiler apron over work clothes that never quite stop smelling of oil and hot iron. Even at rest he looks built around the assumption that brute force is sometimes the polite option."
+        ),
+        notes: htmlParagraphs(
+          "Cobb wants the party to solve the parn problem in a way that leaves Black Spring's defenses stronger, not merely repaired after the fact. He is skeptical of fancy plans until someone explains where the bolts, blades, and bodies go.",
+          "In a fight or emergency he defaults to hard labor and harder language. Give him a barricade to raise or a gate to brace and he becomes immediately useful."
+        ) + htmlList([
+          "<strong>Roleplay cues:</strong> gravel voice, practical questions, and compliments so grudging they sound like accusations.",
+          "<strong>What he wants:</strong> keep the forge running, protect the palisade hardware, and punish whatever is drawing parns to worked metal.",
+          "<strong>Adventure hook:</strong> Cobb can arm locals, reinforce doors, or point out which stores of bright alloy are most likely to attract another raid.",
+          "<strong>Pressure point:</strong> damage to the forge or loss of crafted heirlooms makes this personal immediately."
+        ])
       }),
       items: [boilerApron, smithHammer, toolSatchel]
     }),
@@ -857,7 +926,24 @@ function buildCustomActors() {
         naturalAttackDamage: "1d4",
         stats: { ms: 12, in: 14, dx: 14, ch: 10, cn: 11, ps: 10 },
         hp: 24,
-        biography: htmlParagraphs("Pell keeps the spring condenser hissing, the radios mostly silent, and the children impressed by doing sparks on purpose.")
+        biography: htmlParagraphs(
+          "Pell Mender is the reason Black Spring's condenser still works instead of being a sacred ruin surrounded by hopeful buckets. He has a salvage tinkerer's gift for coaxing bad machinery into one more useful season, usually by understanding it half a step better than it understands itself.",
+          "As a raccoon-derived mutant, Pell combines nimble hands, compulsive curiosity, and a willingness to open housings clearly labeled with warning glyphs. The fact that he survives this pattern has done unfortunate things to his confidence.",
+          "He was the first villager to realize the dusk raid pattern matched strange condenser readings, and he has been scribbling resonance notes ever since. Pell is excited in the way only a man standing near a terrible idea with a notebook can be."
+        ),
+        appearance: htmlParagraphs(
+          "A quick-moving raccoon mutant with clever hands, ringed tail, smoke-dark fingerpads, and goggles that are always either on his forehead or missing while sitting on his head.",
+          "His patched clothes are loaded with wire, chalk, springs, and tiny labeled pockets, and he smells faintly of ozone even before he starts showing off."
+        ),
+        notes: htmlParagraphs(
+          "Pell wants the party to confirm his theory that some Ancient crystal or relay device in the sinkhole is driving the parns into a frenzy. He is brave enough to go near danger if science is involved and sensible enough to prefer that other people go first.",
+          "During crisis scenes Pell talks faster, gestures wider, and becomes maddeningly correct about details nobody else wanted to notice."
+        ) + htmlList([
+          "<strong>Roleplay cues:</strong> rapid speech, bright enthusiasm, and a tendency to say alarming technical things like they are good news.",
+          "<strong>What he wants:</strong> preserve the condenser, prove the resonance link, and get a look at the culprit without dying embarrassingly.",
+          "<strong>Adventure hook:</strong> Pell can provide the resonance sketches and identify the Choir Shard as something worth destroying, isolating, or hauling away with terrible consequences.",
+          "<strong>Pressure point:</strong> damage to delicate equipment makes him frantic and distractible until someone refocuses him."
+        ])
       }),
       items: [patchCloak, toolSatchel, repairRig, mutationSource("Electrical Generation")]
     }),
@@ -877,7 +963,24 @@ function buildCustomActors() {
         naturalAttackDamage: "1d4",
         stats: { ms: 10, in: 12, dx: 11, ch: 7, cn: 15, ps: 12 },
         hp: 32,
-        biography: htmlParagraphs("Lantern-8 monitors the black spring, filters grit from the condenser, and complains about algae in a voice that suggests deep personal betrayal."),
+        biography: htmlParagraphs(
+          "Lantern-8 was once an industrial service robot assigned to water purification, flow control, and maintenance oversight in a facility that no longer exists and was probably intolerable when it did. Black Spring woke it back up because they needed a machine that understood pumps more than they did.",
+          "Since reactivation it has made itself indispensable by monitoring the spring, maintaining filters, and issuing increasingly specific complaints about contamination, pressure drift, and the moral character of algae. The villagers mostly translate its attitude as affection wearing steel boots.",
+          "Lantern-8 has also logged low-frequency anomalies from the northeast and regards the pattern as an equipment problem large enough to include organic casualties. It does not consider this an acceptable maintenance environment."
+        ),
+        appearance: htmlParagraphs(
+          "A squat, durable water-service robot with brass-caged lamps, a dented cylindrical torso, retractable filtration arms, and ceramic plating stained dark by years of mineral spray.",
+          "Indicator lights blink across its chassis in patient amber rhythms until something offends it, at which point the whole unit seems to brighten with bureaucratic disappointment."
+        ),
+        notes: htmlParagraphs(
+          "Lantern-8 wants stable water output, functioning filters, and fewer emergencies caused by biological improvisation. It is more helpful than warm, but it will commit itself fully to anyone protecting the spring infrastructure.",
+          "When stressed, Lantern-8 becomes intensely procedural. That can be useful if the village needs triage assignments, but infuriating if someone wants flexibility in the middle of a crisis."
+        ) + htmlList([
+          "<strong>Roleplay cues:</strong> precise diction, passive-aggressive maintenance language, and occasional flashes of genuine concern disguised as process enforcement.",
+          "<strong>What it wants:</strong> keep the spring operational, reduce system contamination, and stop the resonance source from degrading local equipment.",
+          "<strong>Adventure hook:</strong> Lantern-8 can corroborate Pell's readings and emphasize that the disturbance is affecting machinery as well as living creatures.",
+          "<strong>Pressure point:</strong> contamination of the water system or reckless handling of Ancient machinery makes it instantly severe."
+        ]),
         robotics: {
           chassis: "Utility Water Chassis",
           identifier: "LANTERN-8",
@@ -1358,22 +1461,57 @@ async function restartFoundryApp() {
 }
 
 async function login(page) {
-  await page.goto(baseUrl, { waitUntil: "networkidle" });
-  if (page.url().includes("/setup")) {
-    await page.evaluate(async (launchWorldId) => {
-      await fetch("/setup", {
+  async function authenticateAdminAndLaunchWorld() {
+    if (!adminPassword) throw new Error("FOUNDRY_ADMIN_PASSWORD is required in the environment to launch the Foundry world.");
+    const result = await page.evaluate(async ({ adminPassword, launchWorldId }) => {
+      const adminResponse = await fetch("/setup", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ action: "adminPassword", adminPassword })
+      });
+      const adminBody = await adminResponse.text();
+      const launchResponse = await fetch("/setup", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ action: "launchWorld", world: launchWorldId })
       });
-    }, worldId);
-    await page.waitForTimeout(1500);
+      const launchBody = await launchResponse.text();
+      return {
+        adminStatus: adminResponse.status,
+        adminBody,
+        launchStatus: launchResponse.status,
+        launchBody
+      };
+    }, { adminPassword, launchWorldId: worldId });
+    if (result.adminStatus >= 400 || result.launchStatus >= 400 || result.launchBody.includes("\"error\"")) {
+      throw new Error(`Unable to launch Foundry world ${worldId}: ${result.launchBody || result.adminBody}`);
+    }
+    await page.waitForTimeout(2500);
   }
-  if (!page.url().includes("/join") && !page.url().includes("/game")) {
+
+  await page.goto(joinUrl, { waitUntil: "networkidle" });
+  if (page.url().includes("/game")) return;
+  const noActiveSession = await page.evaluate(() => {
+    const error = document.querySelector(".error-details");
+    return /no active game session/i.test(error?.textContent ?? "");
+  });
+  if (noActiveSession) {
+    await authenticateAdminAndLaunchWorld();
     await page.goto(joinUrl, { waitUntil: "networkidle" });
   }
-  if (page.url().includes("/game")) return;
-  await page.goto(joinUrl, { waitUntil: "networkidle" });
+  try {
+    await page.waitForFunction(() => {
+      const select = document.querySelector('select[name="userid"]');
+      return select instanceof HTMLSelectElement && [...select.options].some((option) => option.value);
+    }, { timeout: 30000 });
+  } catch (error) {
+    await authenticateAdminAndLaunchWorld();
+    await page.goto(joinUrl, { waitUntil: "networkidle" });
+    await page.waitForFunction(() => {
+      const select = document.querySelector('select[name="userid"]');
+      return select instanceof HTMLSelectElement && [...select.options].some((option) => option.value);
+    }, { timeout: 30000 });
+  }
   const selectedUser = await page.evaluate((preferredId) => {
     const select = document.querySelector('select[name="userid"]');
     if (!(select instanceof HTMLSelectElement)) return "";
@@ -1391,8 +1529,8 @@ async function login(page) {
     return "";
   }, userId);
   if (!selectedUser) throw new Error("No enabled Foundry user is available on the join page.");
-  if (!adminPassword) throw new Error("FOUNDRY_ADMIN_PASSWORD is required in the environment to log into Foundry.");
-  await page.fill('input[name="adminPassword"]', adminPassword);
+  await page.waitForSelector('input[name="password"]', { timeout: 30000 });
+  if (userPassword) await page.fill('input[name="password"]', userPassword);
   await page.getByRole("button", { name: /Join Game Session/i }).click();
   await page.waitForURL("**/game", { timeout: 20000 });
   await page.waitForTimeout(3000);
@@ -1440,6 +1578,8 @@ async function buildAdventureContent(page) {
         managed: true
       }
     });
+    const htmlParagraphs = (...parts) => parts.filter(Boolean).map((text) => `<p>${text}</p>`).join("");
+    const htmlList = (items) => `<ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>`;
 
     const managedFolderNames = new Set([moduleTitle]);
 
@@ -1512,29 +1652,75 @@ async function buildAdventureContent(page) {
     rellixSource.flags = managedFlag(rellixSource);
     rellixSource.system.details.role = "two-minded huntress";
     rellixSource.system.details.alliance = "Only herself";
-    rellixSource.system.biography.value = [
-      "<p>A female orlen stalking the Thornglass Orchard in search of the Sunkey Prism stolen by the parns.</p>",
-      "<p>Rellix will spare Black Spring if the heroes deliver the prism. She is not trustworthy exactly, but she is very capable of honoring a bargain that saves her time.</p>"
-    ].join("");
+    rellixSource.system.biography.value = htmlParagraphs(
+      "Rellix of the Thornglass is a female orlen stalking the orchard paths and sinkhole margins for one reason: the parns stole a polished Ancient prism from one of her caches, and she intends to get it back with or without anyone's comfort.",
+      "Unlike the mad urgency driving the Glasshive, Rellix is coldly purposeful. She is willing to let Black Spring suffer while she watches the situation ripen, but she is practical enough to accept an arrangement that returns her property without wasting her strength.",
+      "Speaking with Rellix always feels like negotiating with two judges sharing one body. One mind is curt and transactional; the other is sharper, more invasive, and far too interested in what fear smells like on people."
+    );
+    rellixSource.system.biography.appearance = htmlParagraphs(
+      "A towering two-headed huntress with bark-dark hide, glassy thorn growths along her shoulders, and long muscled arms built for climbing broken ruins and tearing prey apart when discussion fails.",
+      "Her twin faces rarely agree on expression. One studies with reptilian stillness while the other shows teeth in small, contemptuous smiles, and both sets of eyes catch reflected light like polished stones."
+    );
+    rellixSource.system.biography.notes = htmlParagraphs(
+      "Rellix is open to bargaining if the party treats her as a dangerous equal rather than a monster to be placated. She wants the Sunkey Prism, not a prolonged fight, and will trade safe passage, local knowledge, and a promise to leave Black Spring alone if the bargain is efficient.",
+      "She becomes more hostile when lied to clumsily, offered substitutes, or made to think the party intends to keep the prism after making terms. If a character demonstrates nerve, perceptiveness, or useful cruelty, one of her minds may begin to respect them."
+    ) + htmlList([
+      "<strong>Roleplay cues:</strong> one head speaks in crisp, spare Common; the other cuts in with unnervingly personal telepathic observations.",
+      "<strong>What she wants:</strong> the Sunkey Prism returned intact and her effort minimized.",
+      "<strong>What changes her stance:</strong> proof the party can reach the nest, credible promises about the prism, or evidence the Choir Shard threatens her interests too.",
+      "<strong>Danger note:</strong> if talks fail, she fights like an ambush predator and withdraws if the exchange stops favoring her."
+    ]);
     applyTokenArt(rellixSource, seed.antagonistArt.rellix);
 
     const parnActorSource = foundry.utils.deepClone(parnSource);
     parnActorSource.folder = antagonistFolder.id;
     parnActorSource.flags = managedFlag(parnActorSource);
+    parnActorSource.system.details.role = "hive raider";
+    parnActorSource.system.biography.value = htmlParagraphs(
+      "Parns are large scavenging hive-creatures that normally raid by appetite, bright surfaces, and ugly opportunism rather than any real strategy. In Black Spring's region they have begun hitting with unusual coordination, persistence, and timing.",
+      "The Glasshive brood has been warped by the Choir Shard's resonance. Instead of dispersing after easy loot, they keep returning to the same targets, dragging off polished salvage, and swarming around reflected light as if trying to feed some shared obsession."
+    );
+    parnActorSource.system.biography.appearance = htmlParagraphs(
+      "A heavy beetle-like horror with plated body segments, hooked forelimbs, grinding mandibles, and barbed spines that vibrate faintly when the Shard's hum is near.",
+      "Its shell catches stray light in oily bands of bronze and black, while the softer joints beneath show raw amber flesh and twitching sensory filaments."
+    );
+    parnActorSource.system.biography.notes = htmlParagraphs(
+      "Run parns as aggressive scavenger-raiders rather than disciplined soldiers. They go for exposed civilians, bright salvage, and isolated targets, then fall back if badly bloodied unless the Shard's influence is strongest nearby.",
+      "They are unusually reactive to polished metal, reflected light, and the Choir Shard's broadcast. Even dead specimens can provide clues through their humming spines and unnatural fixation."
+    ) + htmlList([
+      "<strong>Roleplay cues:</strong> constant clicking, abrupt swarm turns, and ugly curiosity toward shiny objects.",
+      "<strong>What they want:</strong> easy meat, bright salvage, and whatever instinct the Shard is pushing into a frenzy.",
+      "<strong>Encounter hook:</strong> careful players can notice the vibrating spines and trace the raids back to a northeast resonance source.",
+      "<strong>Tactical note:</strong> they pressure flanks and stragglers first, then pile onto weakness."
+    ]);
     applyTokenArt(parnActorSource, seed.antagonistArt.parn);
 
     const alphaSource = foundry.utils.deepClone(parnSource);
     alphaSource.name = "Parn Alpha of the Choir";
     alphaSource.folder = antagonistFolder.id;
     alphaSource.flags = managedFlag(alphaSource);
+    alphaSource.system.details.role = "shard-maddened brood alpha";
     alphaSource.system.details.level = Math.max(12, Number(alphaSource.system.details.level || 10) + 2);
     alphaSource.system.resources.hp.base = 70;
     alphaSource.system.resources.hp.value = 70;
     alphaSource.system.resources.hp.max = 70;
-    alphaSource.system.biography.value = [
-      "<p>This oversized parn has nested closest to the Choir Shard and is visibly agitated by its resonance.</p>",
-      "<p>It strikes harder, endures longer, and never stops making the awful humming click that sets everyone's teeth on edge.</p>"
-    ].join("");
+    alphaSource.system.biography.value = htmlParagraphs(
+      "This oversized parn has nested closest to the Choir Shard and absorbed more of its resonance than the rest of the brood. It does not merely raid; it drives the hive's violence forward like a living tuning fork for the Glasshive's madness.",
+      "The alpha is more durable, more aggressive, and far less willing to break off a fight than ordinary parns. It behaves less like a scavenger and more like a guardian repeatedly jolted awake by the crystal's pulse."
+    );
+    alphaSource.system.biography.appearance = htmlParagraphs(
+      "A swollen, battle-scarred brood alpha with thicker plating, brighter cracks of bioluminescent resonance in the shell, and spines that sing audibly when it is enraged.",
+      "Its mandibles chatter in harsh, metallic pulses and its forelimbs end in heavier hooked claws scarred by stone, steel, and whatever else got between it and the Shard."
+    );
+    alphaSource.system.biography.notes = htmlParagraphs(
+      "Use the alpha as a momentum piece. It presses toward the loudest threat, the brightest object, or anyone close to the Choir Shard, and it can keep lesser parns engaged by sheer furious presence.",
+      "If the Shard is shielded, moved, or broken, the alpha should feel the change immediately. That gives observant players a strong read that the crystal is not just treasure but the nerve center of the whole problem."
+    ) + htmlList([
+      "<strong>Roleplay cues:</strong> metallic clicking loud enough to hurt, violent fixations, and sudden lunges toward the Shard or its handlers.",
+      "<strong>What it wants:</strong> remain near the Choir Shard and destroy anything threatening the resonance source.",
+      "<strong>Encounter hook:</strong> its behavior can tip players off that moving the Shard changes the battle.",
+      "<strong>Tactical note:</strong> let it anchor the fight around the relay core instead of wandering like a normal brute."
+    ]);
     applyTokenArt(alphaSource, seed.antagonistArt.parnAlpha ?? seed.antagonistArt.parn);
 
     const createdAntagonists = await Actor.createDocuments([parnActorSource, alphaSource, rellixSource], { renderSheet: false });
@@ -1863,6 +2049,53 @@ async function verifyImport(page) {
       throw new Error("Handout journals did not import.");
     }
 
+    const npcNames = [
+      "Speaker Sela Harrow",
+      "Captain Tern Voss",
+      "Mother Brin",
+      "Cobb Irontine",
+      "Pell Mender",
+      "Lantern-8",
+      "Rellix of the Thornglass",
+      "Parn",
+      "Parn Alpha of the Choir"
+    ];
+    const npcBioAudit = {};
+    for (const name of npcNames) {
+      const actor = game.actors.find((candidate) => candidate.name === name);
+      if (!actor) throw new Error(`Expected NPC actor "${name}" was missing after import.`);
+      const role = String(actor.system.details?.role ?? "").trim();
+      const biography = String(actor.system.biography?.value ?? "").trim();
+      const appearance = String(actor.system.biography?.appearance ?? "").trim();
+      const notes = String(actor.system.biography?.notes ?? "").trim();
+      if (!role || !biography || !appearance || !notes) {
+        throw new Error(`NPC actor "${name}" imported without complete bio fields.`);
+      }
+      npcBioAudit[name] = {
+        role,
+        biographyLength: biography.length,
+        appearanceLength: appearance.length,
+        notesLength: notes.length
+      };
+    }
+
+    const sampleSheets = {};
+    for (const name of ["Speaker Sela Harrow", "Rellix of the Thornglass", "Parn", "Parn Alpha of the Choir"]) {
+      const actor = game.actors.find((candidate) => candidate.name === name);
+      const enrichedBiography = await TextEditor.enrichHTML(actor.system.biography?.value ?? "");
+      const enrichedAppearance = await TextEditor.enrichHTML(actor.system.biography?.appearance ?? "");
+      const enrichedNotes = await TextEditor.enrichHTML(actor.system.biography?.notes ?? "");
+      if (!String(enrichedBiography ?? "").trim() || !String(enrichedAppearance ?? "").trim() || !String(enrichedNotes ?? "").trim()) {
+        throw new Error(`Actor sheet context for "${name}" did not render bio-tab content.`);
+      }
+      sampleSheets[name] = {
+        role: actor.system.details.role,
+        biographyRendered: enrichedBiography.length,
+        appearanceRendered: enrichedAppearance.length,
+        notesRendered: enrichedNotes.length
+      };
+    }
+
     return {
       summary,
       villageTokens: villageScene.tokens.size,
@@ -1872,7 +2105,9 @@ async function verifyImport(page) {
       nestTiles: nestScene.tiles.size,
       villageNotes: villageScene.notes.size,
       wildernessNotes: wildernessScene.notes.size,
-      nestNotes: nestScene.notes.size
+      nestNotes: nestScene.notes.size,
+      npcBioAudit,
+      sampleSheets
     };
   }, { moduleId, packName, moduleTitle });
 }

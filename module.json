@@ -2,7 +2,7 @@
   "id": "parns-of-black-spring",
   "title": "The Parns of Black Spring",
   "description": "A Foundry VTT v13 Gamma World 1e adventure module featuring the village of Black Spring, six pregenerated characters, named villagers, a staged parn raid, a wilderness negotiation with an orlen huntress, and the Glasshive nest where a cracked crystal has driven the parns into a killing frenzy.",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "compatibility": {
     "minimum": "13",
     "verified": "13",
