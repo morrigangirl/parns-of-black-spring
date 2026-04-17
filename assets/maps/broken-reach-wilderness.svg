@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3200" height="2200" viewBox="0 0 3200 2200">
+      <defs>
+        <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#c9bf96" />
+          <stop offset="100%" stop-color="#876848" />
+        </linearGradient>
+        <radialGradient id="crater" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#2b3944" />
+          <stop offset="100%" stop-color="#171d24" />
+        </radialGradient>
+      </defs>
+      <rect width="3200" height="2200" fill="url(#bg)" />
+      <path d="M0 1520 C380 1380 618 1352 942 1410 S1602 1620 1942 1504 S2648 1222 3200 1288" fill="none" stroke="#425662" stroke-width="62" opacity="0.5" />
+      <path d="M0 1522 C380 1382 618 1354 942 1412 S1602 1622 1942 1506 S2648 1224 3200 1290" fill="none" stroke="#203543" stroke-width="18" opacity="0.72" />
+      <path d="M234 1640 C532 1254 878 1048 1288 940 C1666 840 2002 842 2384 978 C2664 1078 2908 1262 3002 1510 C3108 1784 2910 1926 2522 1926 C2102 1926 1710 1726 1262 1716 C876 1708 512 1836 240 1762 C118 1728 132 1730 234 1640 Z" fill="#9f7b56" opacity="0.6" />
+      <path d="M1768 640 C1922 470 2114 370 2336 332 C2542 298 2724 340 2828 434 C2922 520 2956 648 2920 764 C2878 896 2784 978 2668 1040 C2528 1116 2360 1168 2142 1184 C1902 1200 1708 1146 1600 1038 C1496 934 1494 800 1768 640 Z" fill="#6d5840" opacity="0.32" />
+      <path d="M110 1742 L514 1472 L908 1384 L1130 1212 L1446 1130 L1764 1126 L2068 1020 L2428 918 L2720 958" fill="none" stroke="#6f492f" stroke-width="20" stroke-dasharray="24 18" opacity="0.72" />
+      <path d="M2280 1106 C2356 1008 2478 932 2612 910 C2732 890 2842 920 2910 982 C2978 1042 2984 1136 2940 1204 C2892 1278 2806 1326 2700 1350 C2568 1380 2446 1374 2352 1330 C2258 1286 2226 1178 2280 1106 Z" fill="url(#crater)" stroke="#c7e4ee" stroke-width="12" opacity="0.95" />
+      <path d="M1324 820 C1492 744 1664 706 1810 714 C1966 724 2098 788 2158 886 C2216 982 2182 1086 2070 1166 C1946 1252 1780 1304 1610 1300 C1436 1296 1302 1232 1236 1128 C1168 1022 1186 882 1324 820 Z" fill="#a1bb73" opacity="0.4" stroke="#4f6530" stroke-width="16" />
+      <circle cx="544" cy="1458" r="114" fill="#3d2e24" opacity="0.6" />
+      <circle cx="544" cy="1458" r="76" fill="#6e90a0" opacity="0.78" />
+      <circle cx="544" cy="1458" r="22" fill="#95fff2" opacity="0.95" />
+      <g fill="#644735" stroke="#e4c682" stroke-width="12">
+        <rect x="418" y="1558" width="152" height="114" rx="10" />
+        <rect x="600" y="1544" width="120" height="96" rx="10" />
+        <rect x="476" y="1710" width="198" height="72" rx="10" />
+      </g>
+      <g stroke="#d4b67f" stroke-width="12" fill="none" opacity="0.72">
+        <path d="M824 1544 L1048 1490 L1224 1422" />
+        <path d="M1280 1388 L1492 1312 L1714 1248" />
+        <path d="M1840 1184 L2034 1118 L2198 1044" />
+        <path d="M2320 990 L2474 972 L2624 988" />
+      </g>
+      <g font-family="Avenir, Trebuchet MS, sans-serif" text-anchor="middle">
+        <text x="1600" y="168" fill="#251812" font-size="82" font-weight="900" letter-spacing="6">THE BROKEN REACH</text>
+        <text x="1600" y="238" fill="#4f3928" font-size="30" letter-spacing="4">wilderness routes between Black Spring, the orlen's claim, and the Glasshive sinkhole</text>
+        <text x="544" y="1492" fill="#f3e1b2" font-size="32" font-weight="900">BLACK SPRING</text>
+        <text x="1780" y="976" fill="#23311a" font-size="42" font-weight="900">THORNGLASS ORCHARD</text>
+        <text x="1778" y="1022" fill="#23311a" font-size="24" font-weight="800">Rellix waits among the broken mirrored trunks.</text>
+        <text x="2612" y="1148" fill="#eaf8ff" font-size="42" font-weight="900">GLASSHIVE SINKHOLE</text>
+        <text x="2580" y="1200" fill="#d6e4ec" font-size="24" font-weight="800">relay ruins and the parn nest below</text>
+        <text x="1100" y="1402" fill="#f1d49c" font-size="34" font-weight="900">SCAR ROAD</text>
+        <text x="290" y="1322" fill="#f1d49c" font-size="30" font-weight="800">black-water cut</text>
+        <text x="2220" y="622" fill="#543925" font-size="34" font-weight="900">SUNDER RIDGE</text>
+        <text x="2426" y="1580" fill="#eef6f9" font-size="32" font-weight="900">NORTH ENTRANCE</text>
+      </g>
+    </svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2800" height="2000" viewBox="0 0 2800 2000">
+      <defs>
+        <linearGradient id="rock" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#544131" />
+          <stop offset="100%" stop-color="#231815" />
+        </linearGradient>
+        <radialGradient id="crystal" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#e9fff8" />
+          <stop offset="35%" stop-color="#88f6df" />
+          <stop offset="100%" stop-color="#106661" />
+        </radialGradient>
+      </defs>
+      <rect width="2800" height="2000" fill="#16181b" />
+      <path d="M142 330 C294 198 510 146 724 170 C944 194 1100 298 1226 382 C1368 474 1488 540 1636 542 C1810 546 1926 448 2052 358 C2208 246 2380 196 2544 226 C2672 250 2738 346 2718 472 C2696 612 2552 708 2410 798 C2252 894 2106 978 2090 1124 C2076 1240 2170 1356 2222 1484 C2278 1620 2242 1748 2148 1814 C2060 1876 1912 1884 1774 1834 C1628 1780 1518 1682 1368 1650 C1202 1616 1052 1700 874 1760 C674 1826 436 1856 294 1758 C156 1664 142 1482 176 1334 C206 1202 284 1098 338 980 C412 824 408 696 332 572 C282 492 178 430 142 330 Z" fill="url(#rock)" stroke="#705742" stroke-width="22" />
+      <g fill="#2c343d" stroke="#7f97a6" stroke-width="10" opacity="0.55">
+        <rect x="538" y="454" width="412" height="230" rx="18" />
+        <rect x="962" y="564" width="272" height="144" rx="12" />
+        <rect x="1210" y="650" width="326" height="204" rx="16" />
+        <rect x="1536" y="862" width="354" height="246" rx="16" />
+        <rect x="1848" y="1184" width="236" height="152" rx="16" />
+      </g>
+      <g fill="none" stroke="#556977" stroke-width="16" opacity="0.5">
+        <path d="M948 626 L1222 734" />
+        <path d="M1518 770 L1698 906" />
+        <path d="M1878 1076 L1958 1188" />
+      </g>
+      <g fill="#7d5130" stroke="#d1a264" stroke-width="10" opacity="0.88">
+        <ellipse cx="870" cy="1162" rx="172" ry="108" />
+        <ellipse cx="694" cy="1322" rx="136" ry="86" />
+        <ellipse cx="1078" cy="1402" rx="160" ry="94" />
+        <ellipse cx="1466" cy="1188" rx="182" ry="112" />
+        <ellipse cx="2056" cy="918" rx="146" ry="92" />
+      </g>
+      <g fill="#20252b" stroke="#8aa1ac" stroke-width="14" opacity="0.78">
+        <path d="M1288 962 L1412 828 L1536 962 L1414 1102 Z" />
+        <circle cx="1414" cy="966" r="44" fill="#0f171b" stroke="#e2d3a0" stroke-width="12" />
+      </g>
+      <g fill="none" stroke="#55bdb2" stroke-width="12" opacity="0.22">
+        <path d="M1282 960 L1138 960" />
+        <path d="M1542 960 L1680 960" />
+        <path d="M1412 822 L1412 712" />
+        <path d="M1412 1110 L1412 1234" />
+      </g>
+      <g fill="none" stroke="#c86144" stroke-width="12" stroke-dasharray="20 18" opacity="0.74">
+        <path d="M634 412 L468 580 L410 814" />
+        <path d="M2260 564 L2408 672 L2510 860" />
+      </g>
+      <g font-family="Avenir, Trebuchet MS, sans-serif" text-anchor="middle">
+        <text x="1400" y="140" fill="#f7e8bd" font-size="80" font-weight="900" letter-spacing="6">THE GLASSHIVE NEST</text>
+        <text x="1400" y="210" fill="#b1d9d5" font-size="28" letter-spacing="4">cracked relay bunker, brood pits, and the relay core chamber</text>
+        <text x="746" y="582" fill="#d7e1e7" font-size="26" font-weight="800">RELAY ENTRY</text>
+        <text x="870" y="1166" fill="#351d13" font-size="24" font-weight="900">BROOD PIT</text>
+        <text x="694" y="1328" fill="#351d13" font-size="24" font-weight="900">FEED TRENCH</text>
+        <text x="1078" y="1408" fill="#351d13" font-size="24" font-weight="900">SPINE HEAP</text>
+        <text x="1466" y="1194" fill="#351d13" font-size="24" font-weight="900">ALPHA DEN</text>
+        <text x="2056" y="924" fill="#351d13" font-size="24" font-weight="900">SIDE CAVERN</text>
+        <text x="1412" y="956" fill="#d9d1a7" font-size="30" font-weight="900">RELAY CORE</text>
+        <text x="1412" y="998" fill="#90d9d1" font-size="20" font-weight="800">The Choir Shard now sits here as a separate salvage piece.</text>
+      </g>
+    </svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+      <rect width="1200" height="900" fill="#efe1be" />
+      <rect x="38" y="38" width="1124" height="824" rx="20" fill="#f6e8c7" stroke="#503a29" stroke-width="10" />
+      <circle cx="278" cy="380" r="120" fill="#172732" stroke="#8af5df" stroke-width="12" />
+      <circle cx="278" cy="380" r="46" fill="#8af5df" />
+      <path d="M278 180 C364 230 416 298 430 380 C416 462 364 530 278 580" fill="none" stroke="#4e7287" stroke-width="10" stroke-dasharray="16 12" />
+      <path d="M278 132 C404 200 482 286 504 380 C482 474 404 560 278 628" fill="none" stroke="#7c98a8" stroke-width="8" stroke-dasharray="12 10" />
+      <path d="M278 240 C336 278 372 328 382 380 C372 432 336 482 278 520" fill="none" stroke="#b1d6dd" stroke-width="8" />
+      <rect x="646" y="220" width="380" height="232" rx="18" fill="#e6d5ae" stroke="#7b5739" stroke-width="8" />
+      <path d="M716 308 L842 254 L962 308 L852 412 Z" fill="#89f0dd" opacity="0.7" stroke="#1d645c" stroke-width="8" />
+      <g font-family="Courier New, monospace" fill="#2f2014">
+        <text x="86" y="116" font-size="54" font-weight="700">PELL'S RESONANCE SKETCHES</text>
+        <text x="88" y="168" font-size="24">condensor output notes, revised after third beetle raid</text>
+        <text x="616" y="528" font-size="24">OBSERVATIONS:</text>
+        <text x="616" y="568" font-size="22">- humming strongest when wind turns northeast</text>
+        <text x="616" y="602" font-size="22">- barbed spines on dead parns vibrate in rhythm</text>
+        <text x="616" y="636" font-size="22">- if this is a relay, something in the sinkhole woke up angry</text>
+        <text x="616" y="690" font-size="22">- Mother Brin says the wounded hear it in their teeth</text>
+        <text x="128" y="734" font-size="28" font-weight="700">working theory:</text>
+        <text x="128" y="776" font-size="24">A cracked Ancient crystal is broadcasting some kind of swarm-compulsion.</text>
+        <text x="128" y="812" font-size="24">If we don't smash it, shield it, or bury it, the raids keep coming.</text>
+      </g>
+    </svg>

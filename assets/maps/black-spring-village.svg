@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="2200" viewBox="0 0 3000 2200">
+      <defs>
+        <linearGradient id="ground" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#cfbb86" />
+          <stop offset="100%" stop-color="#a67f57" />
+        </linearGradient>
+        <pattern id="dust" width="160" height="160" patternUnits="userSpaceOnUse">
+          <circle cx="24" cy="28" r="6" fill="#a37852" opacity="0.12" />
+          <circle cx="112" cy="42" r="4" fill="#8d6748" opacity="0.1" />
+          <circle cx="78" cy="128" r="5" fill="#6e533d" opacity="0.08" />
+        </pattern>
+      </defs>
+      <rect width="3000" height="2200" fill="url(#ground)" />
+      <rect width="3000" height="2200" fill="url(#dust)" />
+      <path d="M0 340 C320 286 520 390 790 356 S1340 244 1656 300 S2280 462 3000 350" fill="none" stroke="#7b8d98" stroke-width="84" opacity="0.34" />
+      <path d="M0 346 C320 292 520 396 790 362 S1340 250 1656 306 S2280 468 3000 356" fill="none" stroke="#2e4957" stroke-width="22" opacity="0.44" />
+      <path d="M248 672 C436 534 760 456 1110 424 C1484 388 1968 420 2292 562 C2556 678 2716 888 2712 1086 C2706 1342 2544 1528 2222 1680 C1900 1836 1314 1906 864 1842 C510 1792 282 1660 202 1460 C126 1270 124 1062 248 672 Z" fill="#a67a4d" stroke="#412718" stroke-width="36" />
+      <path d="M372 796 C534 646 830 586 1168 556 C1512 524 1888 548 2142 650 C2400 752 2528 924 2502 1122 C2476 1320 2338 1466 2064 1602 C1778 1742 1342 1790 978 1744 C648 1702 426 1570 356 1362 C302 1204 290 980 372 796 Z" fill="#c7a16d" stroke="#744b30" stroke-width="18" />
+      <path d="M388 1620 L872 1954" stroke="#6f4a2c" stroke-width="18" stroke-dasharray="24 20" opacity="0.55" />
+      <path d="M2304 602 L2764 314" stroke="#6f4a2c" stroke-width="18" stroke-dasharray="24 20" opacity="0.55" />
+      <path d="M980 1730 C1130 1562 1322 1414 1548 1288 C1700 1206 1858 1128 2050 1088" fill="none" stroke="#8d6340" stroke-width="34" stroke-linecap="round" opacity="0.78" />
+      <path d="M1044 1678 C1164 1548 1310 1444 1474 1348 C1628 1256 1794 1174 1970 1134" fill="none" stroke="#d5bc8d" stroke-width="12" stroke-linecap="round" opacity="0.95" />
+      <g fill="#70503a" stroke="#e2c994" stroke-width="14">
+        <rect x="1188" y="1058" width="250" height="178" rx="14" />
+        <rect x="1516" y="928" width="210" height="160" rx="12" />
+        <rect x="1500" y="1184" width="276" height="176" rx="12" />
+        <rect x="936" y="1188" width="198" height="152" rx="12" />
+        <rect x="1888" y="1162" width="238" height="146" rx="12" />
+        <rect x="1128" y="818" width="190" height="136" rx="12" />
+        <rect x="1704" y="714" width="150" height="120" rx="12" />
+        <rect x="796" y="952" width="108" height="108" rx="10" />
+        <rect x="2140" y="1008" width="132" height="124" rx="10" />
+        <rect x="2058" y="1380" width="156" height="118" rx="10" />
+      </g>
+      <g fill="#5e4331" stroke="#efc87d" stroke-width="10">
+        <circle cx="1440" cy="1022" r="74" />
+        <circle cx="1440" cy="1022" r="28" fill="#13242d" />
+        <circle cx="1440" cy="1022" r="12" fill="#8af0df" />
+      </g>
+      <g fill="none" stroke="#503423" stroke-width="12" opacity="0.65">
+        <path d="M760 1446 L988 1446 L988 1610" />
+        <path d="M2056 1452 L2308 1452 L2308 1280" />
+        <path d="M720 948 L608 890 L548 944 L596 1042 L698 1070" />
+      </g>
+      <g fill="#b07a4f" stroke="#6f482b" stroke-width="10" opacity="0.92">
+        <rect x="520" y="1422" width="184" height="162" rx="10" />
+        <rect x="2380" y="704" width="184" height="124" rx="10" />
+        <rect x="592" y="790" width="118" height="92" rx="10" />
+      </g>
+      <g font-family="Avenir, Trebuchet MS, sans-serif" text-anchor="middle">
+        <text x="1500" y="180" fill="#241711" font-size="86" font-weight="900" letter-spacing="6">BLACK SPRING VILLAGE</text>
+        <text x="1500" y="248" fill="#4d3425" font-size="28" letter-spacing="4">dust-blown salvage hamlet around a black-water condenser</text>
+        <text x="1440" y="1036" fill="#f0dca6" font-size="30" font-weight="900">BLACK SPRING</text>
+        <text x="1280" y="1164" fill="#f7e6bc" font-size="24" font-weight="800">MEETING HALL</text>
+        <text x="1622" y="1018" fill="#f7e6bc" font-size="24" font-weight="800">CONDENSER YARD</text>
+        <text x="1638" y="1286" fill="#f7e6bc" font-size="24" font-weight="800">GRANARY</text>
+        <text x="1035" y="1280" fill="#f7e6bc" font-size="24" font-weight="800">HEALER</text>
+        <text x="2008" y="1254" fill="#f7e6bc" font-size="24" font-weight="800">TINKER YARD</text>
+        <text x="1222" y="894" fill="#f7e6bc" font-size="24" font-weight="800">SMITHY</text>
+        <text x="1778" y="780" fill="#f7e6bc" font-size="22" font-weight="800">WATCHTOWER</text>
+        <text x="612" y="842" fill="#f7e6bc" font-size="20" font-weight="800">WEST GATE</text>
+        <text x="2470" y="772" fill="#241711" font-size="28" font-weight="800">GOAT PENS</text>
+        <text x="612" y="1502" fill="#241711" font-size="28" font-weight="800">ASH PATCH</text>
+        <text x="2520" y="352" fill="#244150" font-size="32" font-weight="800">OLD CAUSEWAY</text>
+      </g>
+    </svg>

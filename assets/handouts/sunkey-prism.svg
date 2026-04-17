@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+      <rect width="1200" height="900" fill="#ebdec0" />
+      <rect x="58" y="58" width="1084" height="784" rx="22" fill="#f5e9ce" stroke="#6f5137" stroke-width="10" />
+      <g transform="translate(600 388)">
+        <ellipse cx="0" cy="244" rx="220" ry="40" fill="#c9b792" opacity="0.65" />
+        <path d="M0 -182 L158 -18 L0 212 L-158 -18 Z" fill="#90f1e0" opacity="0.72" stroke="#1c6e67" stroke-width="10" />
+        <path d="M0 -182 L0 212 M-158 -18 L158 -18" stroke="#c8fff7" stroke-width="8" opacity="0.8" />
+      </g>
+      <g stroke="#89f5df" stroke-width="10" opacity="0.36">
+        <path d="M756 254 L970 184" />
+        <path d="M760 318 L1028 318" />
+        <path d="M756 382 L972 454" />
+      </g>
+      <g font-family="Courier New, monospace" fill="#2d1f14">
+        <text x="106" y="132" font-size="54" font-weight="700">SUNKEY PRISM</text>
+        <text x="108" y="186" font-size="24">scavenger sketch based on Pell's description and too much confidence</text>
+        <text x="104" y="664" font-size="28">- polished Ancient cylinder, faceted like cut glass</text>
+        <text x="104" y="708" font-size="28">- throws clean light farther than it should</text>
+        <text x="104" y="752" font-size="28">- Rellix insists it belongs to her, which is not proof but is very on brand</text>
+        <text x="104" y="796" font-size="28">- parns seem drawn to the reflections</text>
+      </g>
+    </svg>

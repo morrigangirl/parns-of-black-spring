@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="850" viewBox="0 0 1100 850">
+      <rect width="1100" height="850" fill="#1d1f24" />
+      <rect x="78" y="70" width="944" height="710" rx="28" fill="#f0ddb9" stroke="#7d5033" stroke-width="12" />
+      <path d="M876 162 C948 210 980 294 952 366 C924 438 838 482 748 468 C658 454 590 386 596 304 C602 222 692 152 792 150 C818 150 850 154 876 162 Z" fill="#7f312b" opacity="0.28" />
+      <g font-family="Georgia, Times New Roman, serif" fill="#2f2014">
+        <text x="140" y="150" font-size="60" font-weight="700">Rellix's Terms</text>
+        <text x="140" y="218" font-size="28">scratched in trade-speech and corrected by someone more telepathic than patient</text>
+        <text x="140" y="314" font-size="36">Bring me the polished prism the beetles stole.</text>
+        <text x="140" y="374" font-size="32">Do that, and I leave Black Spring alone.</text>
+        <text x="140" y="434" font-size="32">Lie to me, and I will remember both your scent and your excuses.</text>
+        <text x="140" y="530" font-size="28">rear entrance to the sinkhole marked if bargain accepted</text>
+        <text x="140" y="594" font-size="28">one head says this is generosity</text>
+        <text x="140" y="636" font-size="28">the other head says do not test her mood</text>
+      </g>
+      <path d="M786 566 C830 492 898 446 964 440" fill="none" stroke="#5b2d24" stroke-width="10" />
+      <path d="M790 620 C860 588 934 590 990 620" fill="none" stroke="#5b2d24" stroke-width="10" />
+    </svg>

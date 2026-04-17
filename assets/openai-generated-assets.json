@@ -1,0 +1,134 @@
+{
+  "generatedAt": "2026-04-16T14:16:29.935Z",
+  "responseModel": "gpt-4.1",
+  "backend": "auto",
+  "concurrency": 2,
+  "assets": [
+    {
+      "id": "module-cover",
+      "outputPath": "assets/module-cover.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "black-spring-village-map",
+      "outputPath": "assets/maps/black-spring-village.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "broken-reach-wilderness-map",
+      "outputPath": "assets/maps/broken-reach-wilderness.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "glasshive-nest-map",
+      "outputPath": "assets/maps/glasshive-nest.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "choir-shard-prop",
+      "outputPath": "assets/props/choir-shard.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "voss-trail-sketch",
+      "outputPath": "assets/handouts/voss-trail-sketch.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "pell-resonance-sketches",
+      "outputPath": "assets/handouts/pell-resonance-sketches.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "rellix-terms",
+      "outputPath": "assets/handouts/rellix-terms.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "sunkey-prism-sketch",
+      "outputPath": "assets/handouts/sunkey-prism.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "nara-quill",
+      "outputPath": "assets/tokens/pregens/nara-quill.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "brakka-siltclaw",
+      "outputPath": "assets/tokens/pregens/brakka-siltclaw.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "ilex-nine-lives",
+      "outputPath": "assets/tokens/pregens/ilex-nine-lives.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "fenrick-reedpaw",
+      "outputPath": "assets/tokens/pregens/fenrick-reedpaw.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "hollow-crane",
+      "outputPath": "assets/tokens/pregens/hollow-crane.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "unit-candle-9",
+      "outputPath": "assets/tokens/pregens/unit-candle-9.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "sela-harrow",
+      "outputPath": "assets/tokens/villagers/sela-harrow.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "tern-voss",
+      "outputPath": "assets/tokens/villagers/tern-voss.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "mother-brin",
+      "outputPath": "assets/tokens/villagers/mother-brin.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "cobb-irontine",
+      "outputPath": "assets/tokens/villagers/cobb-irontine.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "pell-mender",
+      "outputPath": "assets/tokens/villagers/pell-mender.png",
+      "status": "skipped",
+      "reason": "exists"
+    },
+    {
+      "id": "lantern-8",
+      "outputPath": "assets/tokens/villagers/lantern-8.png",
+      "status": "skipped",
+      "reason": "exists"
+    }
+  ]
+}
